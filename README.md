@@ -5,15 +5,14 @@ A simple, single-page developer portfolio template built with plain HTML, CSS, a
 ## Workshop Steps
 
 1. **Fork or clone** this repository to your GitHub account.
-2. **Open `index.html`** and replace the placeholder details with your own.
+2. **Open `index.html`** and edit the `PROFILE` block right at the top of the file—everything on the page updates automatically from that one place.
 3. **Preview locally** by opening `index.html` in your browser.
 4. **Commit and push** your changes to GitHub.
-5. *(Optional)* **Deploy** with **Settings → Pages → Deploy from a branch** (`main` / root).
+5. *(Optional)* **Deploy** via **Settings → Pages → Deploy from a branch** (`main` / `/ (root)`).
 
-## What to Edit in `index.html`
+## What’s Inside `PROFILE` (`index.html`)
 
-- **Title & Brand**: `[Your Name]`, `[yourname].dev`, brand mark (`y.`), and avatar initials (`YN`)
-- **Hero & About**: your role/major, city, college, and short bio
-- **Skills (`#skills`)**: update the `<span class="tag">` items with your tools and languages
-- **Projects (`#projects`)**: update the 3 project titles, descriptions, tech tags, and `github.com/yourusername/...` links
-- **Contact & Socials (`#footer`)**: replace `you@example.com` and `yourusername` links for GitHub, LinkedIn, and Instagram
+- **Identity & Brand**: `firstName`, `lastName`, `handle`, `brandMark`, `initials`
+- **Intro & Education**: `role`, `location`, `college`, `year`, `bio`, `typedPhrases`
+- **Links**: `email`, `github`, `linkedin`, `instagram`
+- **Content**: `skills`, `projects`, `aboutHeadline` / `aboutSubheadline` / paragraphs, and `interests`
