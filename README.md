@@ -8,7 +8,7 @@ A simple, single-page developer portfolio template built with plain HTML, CSS, a
 2. **Open `index.html`** and replace the placeholder details with your own.
 3. **Preview locally** by opening `index.html` in your browser.
 4. **Commit and push** your changes to GitHub.
-5. *(Optional)* **Deploy** with **Settings → Pages → Deploy from a branch** (`main` / root).
+5. **Deploy** with **Settings → Pages → Deploy from a branch** (`main` / root).
 
 ## What to Edit in `index.html`
 
